@@ -1,0 +1,15 @@
+# Quick setup script for environment variables
+# Copy this to ~/.gradle/gradle.properties or set as environment variables
+
+# Sonatype Central Portal credentials
+JRELEASER_MAVENCENTRAL_SONATYPE_USERNAME=your-username-here
+JRELEASER_MAVENCENTRAL_SONATYPE_PASSWORD=your-user-token-here
+
+# GPG signing credentials
+JRELEASER_GPG_PASSPHRASE=your-gpg-passphrase
+JRELEASER_GPG_PUBLIC_KEY=your-gpg-public-key
+JRELEASER_GPG_SECRET_KEY=your-gpg-secret-key-base64
+
+# Signing configuration
+signing.gnupg.keyName=your-gpg-key-id
+signing.gnupg.passphrase=your-gpg-passphrase

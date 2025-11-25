@@ -1,0 +1,82 @@
+# Gradle
+.gradle/
+build/
+!gradle/wrapper/gradle-wrapper.jar
+gradle-app.setting
+!gradle-wrapper.properties
+*.sw?
+.#*
+*#
+*~
+/build
+/code
+.classpath
+.project
+.settings
+.metadata
+.factorypath
+
+# IDEA
+.idea/
+*.iml
+*.ipr
+*.iws
+out/
+.idea_modules/
+
+# Eclipse
+.classpath
+.project
+.settings/
+bin/
+
+# NetBeans
+nbproject/
+nbbuild/
+dist/
+nbdist/
+.nb-gradle/
+
+# VS Code
+.vscode/
+
+# Mac
+.DS_Store
+
+# Windows
+Thumbs.db
+ehthumbs.db
+Desktop.ini
+
+# Package Files
+*.jar
+*.war
+*.nar
+*.ear
+*.zip
+*.tar.gz
+*.rar
+
+# Log files
+*.log
+
+# JReleaser
+out/
+
+# Test files (你的测试图片可以选择性保留)
+test/*.png
+test/*.jpg
+!test/test-rembg.png
+
+# GPG keys (重要！不要提交密钥)
+*.asc
+*.gpg
+seckey.*
+pubkey.*
+
+# Sensitive config (如果有本地覆盖配置)
+publish-setup-local.ps1
+local.properties
+
+# Maven Central staging
+staging-deploy/
