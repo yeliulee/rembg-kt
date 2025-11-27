@@ -132,25 +132,27 @@ object Rembg {
      */
     private fun postProcess(mask: BufferedImage): BufferedImage {
         val mat = bufferedImageToMat(mask)
-        
-        // Apply Gaussian blur
-        val blurred = Mat()
-        Imgproc.GaussianBlur(mat, blurred, Size(5.0, 5.0), 2.0)
-        
-        // Apply morphological opening
+
+        // Morphological opening
         val kernel = Imgproc.getStructuringElement(Imgproc.MORPH_ELLIPSE, Size(3.0, 3.0))
         val opened = Mat()
-        Imgproc.morphologyEx(blurred, opened, Imgproc.MORPH_OPEN, kernel)
-        
-        val result = matToBufferedImage(opened)
-        
+        Imgproc.morphologyEx(mat, opened, Imgproc.MORPH_OPEN, kernel)
+
+        // Gaussian blur
+        val blurred = Mat()
+        Imgproc.GaussianBlur(opened, blurred, Size(5.0, 5.0), 2.0)
+
+        val result = matToBufferedImage(blurred)
+
+        // Release Mats
         mat.release()
+        opened.release()
         blurred.release()
         kernel.release()
-        opened.release()
-        
+
         return result
     }
+
     
     /**
      * Apply cutout using the mask.
