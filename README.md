@@ -21,7 +21,7 @@ A Kotlin/JVM port of [rembg](https://github.com/danielgatis/rembg), a tool to re
 
 ```kotlin
 dependencies {
-    implementation("io.github.yeliulee:rembg:1.0.0")
+    implementation("io.github.yeliulee:rembg:1.0.1")
 }
 ```
 
@@ -29,7 +29,7 @@ dependencies {
 
 ```groovy
 dependencies {
-    implementation 'io.github.yeliulee:rembg:1.0.0'
+    implementation 'io.github.yeliulee:rembg:1.0.1'
 }
 ```
 
@@ -39,7 +39,7 @@ dependencies {
 <dependency>
     <groupId>io.github.yeliulee</groupId>
     <artifactId>rembg</artifactId>
-    <version>1.0.0</version>
+    <version>1.0.1</version>
 </dependency>
 ```
 
